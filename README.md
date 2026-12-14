@@ -1,2 +1,2 @@
 # nueva_prueba
-prueba ramas
+prueba rama-1 *nueva
